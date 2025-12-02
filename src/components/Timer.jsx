@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 import soundFile from "../assets/sound/soun.mp3"; // Correct import
 
 export const Timer = () => {
-  const pomodoroTime = 0.1 * 60; // 6 seconds for testing
+  const pomodoroTime = 25 * 60; // 6 seconds for testing
   const shortBreakTime = 5 * 60;
   const longBreakTime = 15 * 60;
 
